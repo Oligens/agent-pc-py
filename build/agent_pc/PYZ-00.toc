@@ -1,0 +1,1709 @@
+('C:\\agent_pc.py\\build\\agent_pc\\PYZ-00.pyz',
+ [('PIL',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\PIL\\__init__.py',
+   'PYMODULE'),
+  ('PIL.BlpImagePlugin',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\PIL\\BlpImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.BmpImagePlugin',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\PIL\\BmpImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.BufrStubImagePlugin',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\PIL\\BufrStubImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.CurImagePlugin',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\PIL\\CurImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.DcxImagePlugin',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\PIL\\DcxImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.DdsImagePlugin',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\PIL\\DdsImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.EpsImagePlugin',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\PIL\\EpsImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.ExifTags',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\PIL\\ExifTags.py',
+   'PYMODULE'),
+  ('PIL.FitsImagePlugin',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\PIL\\FitsImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.FliImagePlugin',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\PIL\\FliImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.FpxImagePlugin',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\PIL\\FpxImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.FtexImagePlugin',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\PIL\\FtexImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.GbrImagePlugin',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\PIL\\GbrImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.GifImagePlugin',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\PIL\\GifImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.GimpGradientFile',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\PIL\\GimpGradientFile.py',
+   'PYMODULE'),
+  ('PIL.GimpPaletteFile',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\PIL\\GimpPaletteFile.py',
+   'PYMODULE'),
+  ('PIL.GribStubImagePlugin',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\PIL\\GribStubImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.Hdf5StubImagePlugin',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\PIL\\Hdf5StubImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.IcnsImagePlugin',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\PIL\\IcnsImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.IcoImagePlugin',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\PIL\\IcoImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.ImImagePlugin',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\PIL\\ImImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.Image',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\PIL\\Image.py',
+   'PYMODULE'),
+  ('PIL.ImageChops',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\PIL\\ImageChops.py',
+   'PYMODULE'),
+  ('PIL.ImageCms',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\PIL\\ImageCms.py',
+   'PYMODULE'),
+  ('PIL.ImageColor',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\PIL\\ImageColor.py',
+   'PYMODULE'),
+  ('PIL.ImageFile',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\PIL\\ImageFile.py',
+   'PYMODULE'),
+  ('PIL.ImageFilter',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\PIL\\ImageFilter.py',
+   'PYMODULE'),
+  ('PIL.ImageMath',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\PIL\\ImageMath.py',
+   'PYMODULE'),
+  ('PIL.ImageMode',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\PIL\\ImageMode.py',
+   'PYMODULE'),
+  ('PIL.ImageOps',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\PIL\\ImageOps.py',
+   'PYMODULE'),
+  ('PIL.ImagePalette',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\PIL\\ImagePalette.py',
+   'PYMODULE'),
+  ('PIL.ImageQt',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\PIL\\ImageQt.py',
+   'PYMODULE'),
+  ('PIL.ImageSequence',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\PIL\\ImageSequence.py',
+   'PYMODULE'),
+  ('PIL.ImageShow',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\PIL\\ImageShow.py',
+   'PYMODULE'),
+  ('PIL.ImageTk',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\PIL\\ImageTk.py',
+   'PYMODULE'),
+  ('PIL.ImageWin',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\PIL\\ImageWin.py',
+   'PYMODULE'),
+  ('PIL.ImtImagePlugin',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\PIL\\ImtImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.IptcImagePlugin',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\PIL\\IptcImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.Jpeg2KImagePlugin',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\PIL\\Jpeg2KImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.JpegImagePlugin',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\PIL\\JpegImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.JpegPresets',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\PIL\\JpegPresets.py',
+   'PYMODULE'),
+  ('PIL.McIdasImagePlugin',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\PIL\\McIdasImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.MicImagePlugin',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\PIL\\MicImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.MpegImagePlugin',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\PIL\\MpegImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.MpoImagePlugin',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\PIL\\MpoImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.MspImagePlugin',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\PIL\\MspImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.PaletteFile',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\PIL\\PaletteFile.py',
+   'PYMODULE'),
+  ('PIL.PalmImagePlugin',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\PIL\\PalmImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.PcdImagePlugin',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\PIL\\PcdImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.PcxImagePlugin',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\PIL\\PcxImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.PdfImagePlugin',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\PIL\\PdfImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.PdfParser',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\PIL\\PdfParser.py',
+   'PYMODULE'),
+  ('PIL.PixarImagePlugin',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\PIL\\PixarImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.PngImagePlugin',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\PIL\\PngImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.PpmImagePlugin',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\PIL\\PpmImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.PsdImagePlugin',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\PIL\\PsdImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.PyAccess',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\PIL\\PyAccess.py',
+   'PYMODULE'),
+  ('PIL.QoiImagePlugin',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\PIL\\QoiImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.SgiImagePlugin',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\PIL\\SgiImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.SpiderImagePlugin',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\PIL\\SpiderImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.SunImagePlugin',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\PIL\\SunImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.TgaImagePlugin',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\PIL\\TgaImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.TiffImagePlugin',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\PIL\\TiffImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.TiffTags',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\PIL\\TiffTags.py',
+   'PYMODULE'),
+  ('PIL.WebPImagePlugin',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\PIL\\WebPImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.WmfImagePlugin',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\PIL\\WmfImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.XVThumbImagePlugin',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\PIL\\XVThumbImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.XbmImagePlugin',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\PIL\\XbmImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.XpmImagePlugin',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\PIL\\XpmImagePlugin.py',
+   'PYMODULE'),
+  ('PIL._binary',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\PIL\\_binary.py',
+   'PYMODULE'),
+  ('PIL._deprecate',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\PIL\\_deprecate.py',
+   'PYMODULE'),
+  ('PIL._typing',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\PIL\\_typing.py',
+   'PYMODULE'),
+  ('PIL._util',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\PIL\\_util.py',
+   'PYMODULE'),
+  ('PIL._version',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\PIL\\_version.py',
+   'PYMODULE'),
+  ('PIL.features',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\PIL\\features.py',
+   'PYMODULE'),
+  ('__future__',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\__future__.py',
+   'PYMODULE'),
+  ('_compat_pickle',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\_compat_pickle.py',
+   'PYMODULE'),
+  ('_compression',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\_compression.py',
+   'PYMODULE'),
+  ('_dummy_thread',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\_dummy_thread.py',
+   'PYMODULE'),
+  ('_py_abc',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\_py_abc.py',
+   'PYMODULE'),
+  ('_pydecimal',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\_pydecimal.py',
+   'PYMODULE'),
+  ('_strptime',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\_strptime.py',
+   'PYMODULE'),
+  ('_threading_local',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\_threading_local.py',
+   'PYMODULE'),
+  ('argparse',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\argparse.py',
+   'PYMODULE'),
+  ('ast',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\ast.py',
+   'PYMODULE'),
+  ('asyncio',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\asyncio\\__init__.py',
+   'PYMODULE'),
+  ('asyncio.base_events',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\asyncio\\base_events.py',
+   'PYMODULE'),
+  ('asyncio.base_futures',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\asyncio\\base_futures.py',
+   'PYMODULE'),
+  ('asyncio.base_subprocess',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\asyncio\\base_subprocess.py',
+   'PYMODULE'),
+  ('asyncio.base_tasks',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\asyncio\\base_tasks.py',
+   'PYMODULE'),
+  ('asyncio.constants',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\asyncio\\constants.py',
+   'PYMODULE'),
+  ('asyncio.coroutines',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\asyncio\\coroutines.py',
+   'PYMODULE'),
+  ('asyncio.events',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\asyncio\\events.py',
+   'PYMODULE'),
+  ('asyncio.exceptions',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\asyncio\\exceptions.py',
+   'PYMODULE'),
+  ('asyncio.format_helpers',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\asyncio\\format_helpers.py',
+   'PYMODULE'),
+  ('asyncio.futures',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\asyncio\\futures.py',
+   'PYMODULE'),
+  ('asyncio.locks',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\asyncio\\locks.py',
+   'PYMODULE'),
+  ('asyncio.log',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\asyncio\\log.py',
+   'PYMODULE'),
+  ('asyncio.proactor_events',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\asyncio\\proactor_events.py',
+   'PYMODULE'),
+  ('asyncio.protocols',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\asyncio\\protocols.py',
+   'PYMODULE'),
+  ('asyncio.queues',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\asyncio\\queues.py',
+   'PYMODULE'),
+  ('asyncio.runners',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\asyncio\\runners.py',
+   'PYMODULE'),
+  ('asyncio.selector_events',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\asyncio\\selector_events.py',
+   'PYMODULE'),
+  ('asyncio.sslproto',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\asyncio\\sslproto.py',
+   'PYMODULE'),
+  ('asyncio.staggered',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\asyncio\\staggered.py',
+   'PYMODULE'),
+  ('asyncio.streams',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\asyncio\\streams.py',
+   'PYMODULE'),
+  ('asyncio.subprocess',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\asyncio\\subprocess.py',
+   'PYMODULE'),
+  ('asyncio.tasks',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\asyncio\\tasks.py',
+   'PYMODULE'),
+  ('asyncio.transports',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\asyncio\\transports.py',
+   'PYMODULE'),
+  ('asyncio.trsock',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\asyncio\\trsock.py',
+   'PYMODULE'),
+  ('asyncio.unix_events',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\asyncio\\unix_events.py',
+   'PYMODULE'),
+  ('asyncio.windows_events',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\asyncio\\windows_events.py',
+   'PYMODULE'),
+  ('asyncio.windows_utils',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\asyncio\\windows_utils.py',
+   'PYMODULE'),
+  ('base64',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\base64.py',
+   'PYMODULE'),
+  ('bidict',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\bidict\\__init__.py',
+   'PYMODULE'),
+  ('bidict._abc',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\bidict\\_abc.py',
+   'PYMODULE'),
+  ('bidict._base',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\bidict\\_base.py',
+   'PYMODULE'),
+  ('bidict._bidict',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\bidict\\_bidict.py',
+   'PYMODULE'),
+  ('bidict._dup',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\bidict\\_dup.py',
+   'PYMODULE'),
+  ('bidict._exc',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\bidict\\_exc.py',
+   'PYMODULE'),
+  ('bidict._frozen',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\bidict\\_frozen.py',
+   'PYMODULE'),
+  ('bidict._iter',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\bidict\\_iter.py',
+   'PYMODULE'),
+  ('bidict._orderedbase',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\bidict\\_orderedbase.py',
+   'PYMODULE'),
+  ('bidict._orderedbidict',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\bidict\\_orderedbidict.py',
+   'PYMODULE'),
+  ('bidict._typing',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\bidict\\_typing.py',
+   'PYMODULE'),
+  ('bidict.metadata',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\bidict\\metadata.py',
+   'PYMODULE'),
+  ('bisect',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\bisect.py',
+   'PYMODULE'),
+  ('bz2',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\bz2.py',
+   'PYMODULE'),
+  ('calendar',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\calendar.py',
+   'PYMODULE'),
+  ('certifi',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\certifi\\__init__.py',
+   'PYMODULE'),
+  ('certifi.core',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\certifi\\core.py',
+   'PYMODULE'),
+  ('charset_normalizer',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\charset_normalizer\\__init__.py',
+   'PYMODULE'),
+  ('charset_normalizer.api',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\charset_normalizer\\api.py',
+   'PYMODULE'),
+  ('charset_normalizer.cd',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\charset_normalizer\\cd.py',
+   'PYMODULE'),
+  ('charset_normalizer.constant',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\charset_normalizer\\constant.py',
+   'PYMODULE'),
+  ('charset_normalizer.legacy',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\charset_normalizer\\legacy.py',
+   'PYMODULE'),
+  ('charset_normalizer.models',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\charset_normalizer\\models.py',
+   'PYMODULE'),
+  ('charset_normalizer.utils',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\charset_normalizer\\utils.py',
+   'PYMODULE'),
+  ('charset_normalizer.version',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\charset_normalizer\\version.py',
+   'PYMODULE'),
+  ('colorsys',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\colorsys.py',
+   'PYMODULE'),
+  ('concurrent',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\concurrent\\__init__.py',
+   'PYMODULE'),
+  ('concurrent.futures',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\concurrent\\futures\\__init__.py',
+   'PYMODULE'),
+  ('concurrent.futures._base',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\concurrent\\futures\\_base.py',
+   'PYMODULE'),
+  ('concurrent.futures.process',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\concurrent\\futures\\process.py',
+   'PYMODULE'),
+  ('concurrent.futures.thread',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\concurrent\\futures\\thread.py',
+   'PYMODULE'),
+  ('configparser',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\configparser.py',
+   'PYMODULE'),
+  ('contextlib',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\contextlib.py',
+   'PYMODULE'),
+  ('contextvars',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\contextvars.py',
+   'PYMODULE'),
+  ('copy',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\copy.py',
+   'PYMODULE'),
+  ('csv',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\csv.py',
+   'PYMODULE'),
+  ('ctypes',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\ctypes\\__init__.py',
+   'PYMODULE'),
+  ('ctypes._aix',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\ctypes\\_aix.py',
+   'PYMODULE'),
+  ('ctypes._endian',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\ctypes\\_endian.py',
+   'PYMODULE'),
+  ('ctypes.macholib',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\ctypes\\macholib\\__init__.py',
+   'PYMODULE'),
+  ('ctypes.macholib.dyld',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\ctypes\\macholib\\dyld.py',
+   'PYMODULE'),
+  ('ctypes.macholib.dylib',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\ctypes\\macholib\\dylib.py',
+   'PYMODULE'),
+  ('ctypes.macholib.framework',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\ctypes\\macholib\\framework.py',
+   'PYMODULE'),
+  ('ctypes.util',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\ctypes\\util.py',
+   'PYMODULE'),
+  ('ctypes.wintypes',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\ctypes\\wintypes.py',
+   'PYMODULE'),
+  ('dataclasses',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\dataclasses.py',
+   'PYMODULE'),
+  ('datetime',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\datetime.py',
+   'PYMODULE'),
+  ('decimal',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\decimal.py',
+   'PYMODULE'),
+  ('dis',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\dis.py',
+   'PYMODULE'),
+  ('dummy_threading',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\dummy_threading.py',
+   'PYMODULE'),
+  ('email',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\email\\__init__.py',
+   'PYMODULE'),
+  ('email._encoded_words',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\email\\_encoded_words.py',
+   'PYMODULE'),
+  ('email._header_value_parser',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\email\\_header_value_parser.py',
+   'PYMODULE'),
+  ('email._parseaddr',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\email\\_parseaddr.py',
+   'PYMODULE'),
+  ('email._policybase',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\email\\_policybase.py',
+   'PYMODULE'),
+  ('email.base64mime',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\email\\base64mime.py',
+   'PYMODULE'),
+  ('email.charset',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\email\\charset.py',
+   'PYMODULE'),
+  ('email.contentmanager',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\email\\contentmanager.py',
+   'PYMODULE'),
+  ('email.encoders',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\email\\encoders.py',
+   'PYMODULE'),
+  ('email.errors',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\email\\errors.py',
+   'PYMODULE'),
+  ('email.feedparser',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\email\\feedparser.py',
+   'PYMODULE'),
+  ('email.generator',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\email\\generator.py',
+   'PYMODULE'),
+  ('email.header',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\email\\header.py',
+   'PYMODULE'),
+  ('email.headerregistry',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\email\\headerregistry.py',
+   'PYMODULE'),
+  ('email.iterators',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\email\\iterators.py',
+   'PYMODULE'),
+  ('email.message',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\email\\message.py',
+   'PYMODULE'),
+  ('email.parser',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\email\\parser.py',
+   'PYMODULE'),
+  ('email.policy',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\email\\policy.py',
+   'PYMODULE'),
+  ('email.quoprimime',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\email\\quoprimime.py',
+   'PYMODULE'),
+  ('email.utils',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\email\\utils.py',
+   'PYMODULE'),
+  ('engineio',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\engineio\\__init__.py',
+   'PYMODULE'),
+  ('engineio.async_client',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\engineio\\async_client.py',
+   'PYMODULE'),
+  ('engineio.async_drivers',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\engineio\\async_drivers\\__init__.py',
+   'PYMODULE'),
+  ('engineio.async_drivers.asgi',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\engineio\\async_drivers\\asgi.py',
+   'PYMODULE'),
+  ('engineio.async_drivers.tornado',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\engineio\\async_drivers\\tornado.py',
+   'PYMODULE'),
+  ('engineio.async_server',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\engineio\\async_server.py',
+   'PYMODULE'),
+  ('engineio.async_socket',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\engineio\\async_socket.py',
+   'PYMODULE'),
+  ('engineio.base_client',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\engineio\\base_client.py',
+   'PYMODULE'),
+  ('engineio.base_server',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\engineio\\base_server.py',
+   'PYMODULE'),
+  ('engineio.base_socket',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\engineio\\base_socket.py',
+   'PYMODULE'),
+  ('engineio.client',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\engineio\\client.py',
+   'PYMODULE'),
+  ('engineio.exceptions',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\engineio\\exceptions.py',
+   'PYMODULE'),
+  ('engineio.json',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\engineio\\json.py',
+   'PYMODULE'),
+  ('engineio.middleware',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\engineio\\middleware.py',
+   'PYMODULE'),
+  ('engineio.packet',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\engineio\\packet.py',
+   'PYMODULE'),
+  ('engineio.payload',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\engineio\\payload.py',
+   'PYMODULE'),
+  ('engineio.server',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\engineio\\server.py',
+   'PYMODULE'),
+  ('engineio.socket',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\engineio\\socket.py',
+   'PYMODULE'),
+  ('engineio.static_files',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\engineio\\static_files.py',
+   'PYMODULE'),
+  ('fnmatch',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\fnmatch.py',
+   'PYMODULE'),
+  ('fractions',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\fractions.py',
+   'PYMODULE'),
+  ('ftplib',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\ftplib.py',
+   'PYMODULE'),
+  ('getopt',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\getopt.py',
+   'PYMODULE'),
+  ('getpass',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\getpass.py',
+   'PYMODULE'),
+  ('gettext',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\gettext.py',
+   'PYMODULE'),
+  ('glob',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\glob.py',
+   'PYMODULE'),
+  ('gzip',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\gzip.py',
+   'PYMODULE'),
+  ('hashlib',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\hashlib.py',
+   'PYMODULE'),
+  ('hmac',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\hmac.py',
+   'PYMODULE'),
+  ('http',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\http\\__init__.py',
+   'PYMODULE'),
+  ('http.client',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\http\\client.py',
+   'PYMODULE'),
+  ('http.cookiejar',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\http\\cookiejar.py',
+   'PYMODULE'),
+  ('http.cookies',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\http\\cookies.py',
+   'PYMODULE'),
+  ('idna',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\idna\\__init__.py',
+   'PYMODULE'),
+  ('idna.core',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\idna\\core.py',
+   'PYMODULE'),
+  ('idna.idnadata',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\idna\\idnadata.py',
+   'PYMODULE'),
+  ('idna.intranges',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\idna\\intranges.py',
+   'PYMODULE'),
+  ('idna.package_data',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\idna\\package_data.py',
+   'PYMODULE'),
+  ('idna.uts46data',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\idna\\uts46data.py',
+   'PYMODULE'),
+  ('importlib',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\importlib\\__init__.py',
+   'PYMODULE'),
+  ('importlib._bootstrap',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\importlib\\_bootstrap.py',
+   'PYMODULE'),
+  ('importlib._bootstrap_external',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\importlib\\_bootstrap_external.py',
+   'PYMODULE'),
+  ('importlib.abc',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\importlib\\abc.py',
+   'PYMODULE'),
+  ('importlib.machinery',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\importlib\\machinery.py',
+   'PYMODULE'),
+  ('importlib.metadata',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\importlib\\metadata.py',
+   'PYMODULE'),
+  ('importlib.resources',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\importlib\\resources.py',
+   'PYMODULE'),
+  ('importlib.util',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\importlib\\util.py',
+   'PYMODULE'),
+  ('inspect',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\inspect.py',
+   'PYMODULE'),
+  ('ipaddress',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\ipaddress.py',
+   'PYMODULE'),
+  ('json',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\json\\__init__.py',
+   'PYMODULE'),
+  ('json.decoder',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\json\\decoder.py',
+   'PYMODULE'),
+  ('json.encoder',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\json\\encoder.py',
+   'PYMODULE'),
+  ('json.scanner',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\json\\scanner.py',
+   'PYMODULE'),
+  ('logging',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\logging\\__init__.py',
+   'PYMODULE'),
+  ('lzma',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\lzma.py',
+   'PYMODULE'),
+  ('mimetypes',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\mimetypes.py',
+   'PYMODULE'),
+  ('mss',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\mss\\__init__.py',
+   'PYMODULE'),
+  ('mss.base',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\mss\\base.py',
+   'PYMODULE'),
+  ('mss.darwin',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\mss\\darwin.py',
+   'PYMODULE'),
+  ('mss.exception',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\mss\\exception.py',
+   'PYMODULE'),
+  ('mss.factory',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\mss\\factory.py',
+   'PYMODULE'),
+  ('mss.linux',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\mss\\linux.py',
+   'PYMODULE'),
+  ('mss.models',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\mss\\models.py',
+   'PYMODULE'),
+  ('mss.screenshot',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\mss\\screenshot.py',
+   'PYMODULE'),
+  ('mss.tools',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\mss\\tools.py',
+   'PYMODULE'),
+  ('mss.windows',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\mss\\windows.py',
+   'PYMODULE'),
+  ('multiprocessing',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\multiprocessing\\__init__.py',
+   'PYMODULE'),
+  ('multiprocessing.connection',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\multiprocessing\\connection.py',
+   'PYMODULE'),
+  ('multiprocessing.context',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\multiprocessing\\context.py',
+   'PYMODULE'),
+  ('multiprocessing.dummy',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\multiprocessing\\dummy\\__init__.py',
+   'PYMODULE'),
+  ('multiprocessing.dummy.connection',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\multiprocessing\\dummy\\connection.py',
+   'PYMODULE'),
+  ('multiprocessing.forkserver',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\multiprocessing\\forkserver.py',
+   'PYMODULE'),
+  ('multiprocessing.heap',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\multiprocessing\\heap.py',
+   'PYMODULE'),
+  ('multiprocessing.managers',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\multiprocessing\\managers.py',
+   'PYMODULE'),
+  ('multiprocessing.pool',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\multiprocessing\\pool.py',
+   'PYMODULE'),
+  ('multiprocessing.popen_fork',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\multiprocessing\\popen_fork.py',
+   'PYMODULE'),
+  ('multiprocessing.popen_forkserver',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\multiprocessing\\popen_forkserver.py',
+   'PYMODULE'),
+  ('multiprocessing.popen_spawn_posix',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\multiprocessing\\popen_spawn_posix.py',
+   'PYMODULE'),
+  ('multiprocessing.popen_spawn_win32',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\multiprocessing\\popen_spawn_win32.py',
+   'PYMODULE'),
+  ('multiprocessing.process',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\multiprocessing\\process.py',
+   'PYMODULE'),
+  ('multiprocessing.queues',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\multiprocessing\\queues.py',
+   'PYMODULE'),
+  ('multiprocessing.reduction',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\multiprocessing\\reduction.py',
+   'PYMODULE'),
+  ('multiprocessing.resource_sharer',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\multiprocessing\\resource_sharer.py',
+   'PYMODULE'),
+  ('multiprocessing.resource_tracker',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\multiprocessing\\resource_tracker.py',
+   'PYMODULE'),
+  ('multiprocessing.shared_memory',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\multiprocessing\\shared_memory.py',
+   'PYMODULE'),
+  ('multiprocessing.sharedctypes',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\multiprocessing\\sharedctypes.py',
+   'PYMODULE'),
+  ('multiprocessing.spawn',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\multiprocessing\\spawn.py',
+   'PYMODULE'),
+  ('multiprocessing.synchronize',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\multiprocessing\\synchronize.py',
+   'PYMODULE'),
+  ('multiprocessing.util',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\multiprocessing\\util.py',
+   'PYMODULE'),
+  ('netrc',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\netrc.py',
+   'PYMODULE'),
+  ('nturl2path',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\nturl2path.py',
+   'PYMODULE'),
+  ('numbers',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\numbers.py',
+   'PYMODULE'),
+  ('opcode',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\opcode.py',
+   'PYMODULE'),
+  ('optparse',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\optparse.py',
+   'PYMODULE'),
+  ('packaging',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\packaging\\__init__.py',
+   'PYMODULE'),
+  ('packaging._structures',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\packaging\\_structures.py',
+   'PYMODULE'),
+  ('packaging.version',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\packaging\\version.py',
+   'PYMODULE'),
+  ('pathlib',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\pathlib.py',
+   'PYMODULE'),
+  ('pickle',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\pickle.py',
+   'PYMODULE'),
+  ('pkgutil',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\pkgutil.py',
+   'PYMODULE'),
+  ('platform',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\platform.py',
+   'PYMODULE'),
+  ('pprint',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\pprint.py',
+   'PYMODULE'),
+  ('py_compile',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\py_compile.py',
+   'PYMODULE'),
+  ('queue',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\queue.py',
+   'PYMODULE'),
+  ('quopri',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\quopri.py',
+   'PYMODULE'),
+  ('random',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\random.py',
+   'PYMODULE'),
+  ('requests',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\requests\\__init__.py',
+   'PYMODULE'),
+  ('requests.__version__',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\requests\\__version__.py',
+   'PYMODULE'),
+  ('requests._internal_utils',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\requests\\_internal_utils.py',
+   'PYMODULE'),
+  ('requests.adapters',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\requests\\adapters.py',
+   'PYMODULE'),
+  ('requests.api',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\requests\\api.py',
+   'PYMODULE'),
+  ('requests.auth',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\requests\\auth.py',
+   'PYMODULE'),
+  ('requests.certs',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\requests\\certs.py',
+   'PYMODULE'),
+  ('requests.compat',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\requests\\compat.py',
+   'PYMODULE'),
+  ('requests.cookies',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\requests\\cookies.py',
+   'PYMODULE'),
+  ('requests.exceptions',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\requests\\exceptions.py',
+   'PYMODULE'),
+  ('requests.hooks',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\requests\\hooks.py',
+   'PYMODULE'),
+  ('requests.models',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\requests\\models.py',
+   'PYMODULE'),
+  ('requests.packages',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\requests\\packages.py',
+   'PYMODULE'),
+  ('requests.sessions',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\requests\\sessions.py',
+   'PYMODULE'),
+  ('requests.status_codes',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\requests\\status_codes.py',
+   'PYMODULE'),
+  ('requests.structures',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\requests\\structures.py',
+   'PYMODULE'),
+  ('requests.utils',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\requests\\utils.py',
+   'PYMODULE'),
+  ('runpy',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\runpy.py',
+   'PYMODULE'),
+  ('secrets',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\secrets.py',
+   'PYMODULE'),
+  ('selectors',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\selectors.py',
+   'PYMODULE'),
+  ('shlex',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\shlex.py',
+   'PYMODULE'),
+  ('shutil',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\shutil.py',
+   'PYMODULE'),
+  ('signal',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\signal.py',
+   'PYMODULE'),
+  ('socket',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\socket.py',
+   'PYMODULE'),
+  ('socketio',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\socketio\\__init__.py',
+   'PYMODULE'),
+  ('socketio.admin',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\socketio\\admin.py',
+   'PYMODULE'),
+  ('socketio.asgi',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\socketio\\asgi.py',
+   'PYMODULE'),
+  ('socketio.async_admin',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\socketio\\async_admin.py',
+   'PYMODULE'),
+  ('socketio.async_aiopika_manager',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\socketio\\async_aiopika_manager.py',
+   'PYMODULE'),
+  ('socketio.async_client',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\socketio\\async_client.py',
+   'PYMODULE'),
+  ('socketio.async_manager',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\socketio\\async_manager.py',
+   'PYMODULE'),
+  ('socketio.async_namespace',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\socketio\\async_namespace.py',
+   'PYMODULE'),
+  ('socketio.async_pubsub_manager',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\socketio\\async_pubsub_manager.py',
+   'PYMODULE'),
+  ('socketio.async_redis_manager',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\socketio\\async_redis_manager.py',
+   'PYMODULE'),
+  ('socketio.async_server',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\socketio\\async_server.py',
+   'PYMODULE'),
+  ('socketio.async_simple_client',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\socketio\\async_simple_client.py',
+   'PYMODULE'),
+  ('socketio.base_client',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\socketio\\base_client.py',
+   'PYMODULE'),
+  ('socketio.base_manager',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\socketio\\base_manager.py',
+   'PYMODULE'),
+  ('socketio.base_namespace',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\socketio\\base_namespace.py',
+   'PYMODULE'),
+  ('socketio.base_server',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\socketio\\base_server.py',
+   'PYMODULE'),
+  ('socketio.client',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\socketio\\client.py',
+   'PYMODULE'),
+  ('socketio.exceptions',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\socketio\\exceptions.py',
+   'PYMODULE'),
+  ('socketio.kafka_manager',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\socketio\\kafka_manager.py',
+   'PYMODULE'),
+  ('socketio.kombu_manager',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\socketio\\kombu_manager.py',
+   'PYMODULE'),
+  ('socketio.manager',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\socketio\\manager.py',
+   'PYMODULE'),
+  ('socketio.middleware',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\socketio\\middleware.py',
+   'PYMODULE'),
+  ('socketio.msgpack_packet',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\socketio\\msgpack_packet.py',
+   'PYMODULE'),
+  ('socketio.namespace',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\socketio\\namespace.py',
+   'PYMODULE'),
+  ('socketio.packet',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\socketio\\packet.py',
+   'PYMODULE'),
+  ('socketio.pubsub_manager',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\socketio\\pubsub_manager.py',
+   'PYMODULE'),
+  ('socketio.redis_manager',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\socketio\\redis_manager.py',
+   'PYMODULE'),
+  ('socketio.server',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\socketio\\server.py',
+   'PYMODULE'),
+  ('socketio.simple_client',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\socketio\\simple_client.py',
+   'PYMODULE'),
+  ('socketio.tornado',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\socketio\\tornado.py',
+   'PYMODULE'),
+  ('socketio.zmq_manager',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\socketio\\zmq_manager.py',
+   'PYMODULE'),
+  ('ssl',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\ssl.py',
+   'PYMODULE'),
+  ('string',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\string.py',
+   'PYMODULE'),
+  ('stringprep',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\stringprep.py',
+   'PYMODULE'),
+  ('subprocess',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\subprocess.py',
+   'PYMODULE'),
+  ('tarfile',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\tarfile.py',
+   'PYMODULE'),
+  ('tempfile',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\tempfile.py',
+   'PYMODULE'),
+  ('textwrap',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\textwrap.py',
+   'PYMODULE'),
+  ('threading',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\threading.py',
+   'PYMODULE'),
+  ('token',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\token.py',
+   'PYMODULE'),
+  ('tokenize',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\tokenize.py',
+   'PYMODULE'),
+  ('tracemalloc',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\tracemalloc.py',
+   'PYMODULE'),
+  ('typing',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\typing.py',
+   'PYMODULE'),
+  ('urllib',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\urllib\\__init__.py',
+   'PYMODULE'),
+  ('urllib.error',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\urllib\\error.py',
+   'PYMODULE'),
+  ('urllib.parse',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\urllib\\parse.py',
+   'PYMODULE'),
+  ('urllib.request',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\urllib\\request.py',
+   'PYMODULE'),
+  ('urllib.response',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\urllib\\response.py',
+   'PYMODULE'),
+  ('urllib3',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\urllib3\\__init__.py',
+   'PYMODULE'),
+  ('urllib3._base_connection',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\urllib3\\_base_connection.py',
+   'PYMODULE'),
+  ('urllib3._collections',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\urllib3\\_collections.py',
+   'PYMODULE'),
+  ('urllib3._request_methods',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\urllib3\\_request_methods.py',
+   'PYMODULE'),
+  ('urllib3._version',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\urllib3\\_version.py',
+   'PYMODULE'),
+  ('urllib3.connection',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\urllib3\\connection.py',
+   'PYMODULE'),
+  ('urllib3.connectionpool',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\urllib3\\connectionpool.py',
+   'PYMODULE'),
+  ('urllib3.contrib',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\urllib3\\contrib\\__init__.py',
+   'PYMODULE'),
+  ('urllib3.contrib.emscripten',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\urllib3\\contrib\\emscripten\\__init__.py',
+   'PYMODULE'),
+  ('urllib3.contrib.emscripten.connection',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\urllib3\\contrib\\emscripten\\connection.py',
+   'PYMODULE'),
+  ('urllib3.contrib.emscripten.fetch',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\urllib3\\contrib\\emscripten\\fetch.py',
+   'PYMODULE'),
+  ('urllib3.contrib.emscripten.request',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\urllib3\\contrib\\emscripten\\request.py',
+   'PYMODULE'),
+  ('urllib3.contrib.emscripten.response',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\urllib3\\contrib\\emscripten\\response.py',
+   'PYMODULE'),
+  ('urllib3.contrib.pyopenssl',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\urllib3\\contrib\\pyopenssl.py',
+   'PYMODULE'),
+  ('urllib3.contrib.socks',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\urllib3\\contrib\\socks.py',
+   'PYMODULE'),
+  ('urllib3.exceptions',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\urllib3\\exceptions.py',
+   'PYMODULE'),
+  ('urllib3.fields',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\urllib3\\fields.py',
+   'PYMODULE'),
+  ('urllib3.filepost',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\urllib3\\filepost.py',
+   'PYMODULE'),
+  ('urllib3.http2',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\urllib3\\http2\\__init__.py',
+   'PYMODULE'),
+  ('urllib3.http2.connection',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\urllib3\\http2\\connection.py',
+   'PYMODULE'),
+  ('urllib3.http2.probe',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\urllib3\\http2\\probe.py',
+   'PYMODULE'),
+  ('urllib3.poolmanager',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\urllib3\\poolmanager.py',
+   'PYMODULE'),
+  ('urllib3.response',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\urllib3\\response.py',
+   'PYMODULE'),
+  ('urllib3.util',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\urllib3\\util\\__init__.py',
+   'PYMODULE'),
+  ('urllib3.util.connection',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\urllib3\\util\\connection.py',
+   'PYMODULE'),
+  ('urllib3.util.proxy',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\urllib3\\util\\proxy.py',
+   'PYMODULE'),
+  ('urllib3.util.request',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\urllib3\\util\\request.py',
+   'PYMODULE'),
+  ('urllib3.util.response',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\urllib3\\util\\response.py',
+   'PYMODULE'),
+  ('urllib3.util.retry',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\urllib3\\util\\retry.py',
+   'PYMODULE'),
+  ('urllib3.util.ssl_',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\urllib3\\util\\ssl_.py',
+   'PYMODULE'),
+  ('urllib3.util.ssl_match_hostname',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\urllib3\\util\\ssl_match_hostname.py',
+   'PYMODULE'),
+  ('urllib3.util.ssltransport',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\urllib3\\util\\ssltransport.py',
+   'PYMODULE'),
+  ('urllib3.util.timeout',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\urllib3\\util\\timeout.py',
+   'PYMODULE'),
+  ('urllib3.util.url',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\urllib3\\util\\url.py',
+   'PYMODULE'),
+  ('urllib3.util.util',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\urllib3\\util\\util.py',
+   'PYMODULE'),
+  ('urllib3.util.wait',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\urllib3\\util\\wait.py',
+   'PYMODULE'),
+  ('uu',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\uu.py',
+   'PYMODULE'),
+  ('uuid',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\uuid.py',
+   'PYMODULE'),
+  ('websocket',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\websocket\\__init__.py',
+   'PYMODULE'),
+  ('websocket._abnf',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\websocket\\_abnf.py',
+   'PYMODULE'),
+  ('websocket._app',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\websocket\\_app.py',
+   'PYMODULE'),
+  ('websocket._cookiejar',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\websocket\\_cookiejar.py',
+   'PYMODULE'),
+  ('websocket._core',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\websocket\\_core.py',
+   'PYMODULE'),
+  ('websocket._exceptions',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\websocket\\_exceptions.py',
+   'PYMODULE'),
+  ('websocket._handshake',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\websocket\\_handshake.py',
+   'PYMODULE'),
+  ('websocket._http',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\websocket\\_http.py',
+   'PYMODULE'),
+  ('websocket._logging',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\websocket\\_logging.py',
+   'PYMODULE'),
+  ('websocket._socket',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\websocket\\_socket.py',
+   'PYMODULE'),
+  ('websocket._ssl_compat',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\websocket\\_ssl_compat.py',
+   'PYMODULE'),
+  ('websocket._url',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\websocket\\_url.py',
+   'PYMODULE'),
+  ('websocket._utils',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\site-packages\\websocket\\_utils.py',
+   'PYMODULE'),
+  ('xml',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\xml\\__init__.py',
+   'PYMODULE'),
+  ('xml.parsers',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\xml\\parsers\\__init__.py',
+   'PYMODULE'),
+  ('xml.parsers.expat',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\xml\\parsers\\expat.py',
+   'PYMODULE'),
+  ('xml.sax',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\xml\\sax\\__init__.py',
+   'PYMODULE'),
+  ('xml.sax._exceptions',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\xml\\sax\\_exceptions.py',
+   'PYMODULE'),
+  ('xml.sax.expatreader',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\xml\\sax\\expatreader.py',
+   'PYMODULE'),
+  ('xml.sax.handler',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\xml\\sax\\handler.py',
+   'PYMODULE'),
+  ('xml.sax.saxutils',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\xml\\sax\\saxutils.py',
+   'PYMODULE'),
+  ('xml.sax.xmlreader',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\xml\\sax\\xmlreader.py',
+   'PYMODULE'),
+  ('xmlrpc',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\xmlrpc\\__init__.py',
+   'PYMODULE'),
+  ('xmlrpc.client',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\xmlrpc\\client.py',
+   'PYMODULE'),
+  ('zipfile',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\zipfile.py',
+   'PYMODULE'),
+  ('zipimport',
+   'c:\\users\\cleef '
+   '2024\\appdata\\local\\programs\\python\\python38\\lib\\zipimport.py',
+   'PYMODULE')])
